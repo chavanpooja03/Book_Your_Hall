@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "RadhaKrishnan Mangal Karyalay",
+  title: "Saptpadi Mangal Karyalay",
   description: "A welcoming venue for weddings and celebrations.",
 };
 

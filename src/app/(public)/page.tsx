@@ -6,7 +6,7 @@ export default function HomePage() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero-content">
           <p className="eyebrow">A place for your special day</p>
-          <h1 id="hero-title">Celebrate together at RadhaKrishnan Mangal Karyalay</h1>
+          <h1 id="hero-title">Celebrate together at Saptpadi Mangal Karyalay</h1>
           <p className="hero-copy">
             A welcoming setting for weddings and meaningful celebrations. Explore
             the hall and get in touch to plan your event.

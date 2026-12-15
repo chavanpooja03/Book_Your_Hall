@@ -1,5 +1,5 @@
 # System Design Document
-## RadhaKrishnan Mangal Karyalay – Hall Booking Website
+## Saptpadi Mangal Karyalay – Hall Booking Website
 
 **Version:** 1.0  
 **Date:** 30 October 2026  
@@ -11,7 +11,7 @@
 
 ## 1.1 Purpose
 
-The purpose of this document is to define the technical architecture and system design of the RadhaKrishnan Mangal Karyalay Hall Booking Website.
+The purpose of this document is to define the technical architecture and system design of the Saptpadi Mangal Karyalay Hall Booking Website.
 
 The application will provide an online platform where customers can explore the hall, check availability, submit booking requests, and track their bookings.
 
@@ -315,14 +315,15 @@ Responsible for calculating the booking amount.
 
 The initial pricing rules are:
 
-| Booking duration | Total amount | Required advance |
+| Booking session | Total amount | Required advance |
 |---|---:|---:|
-| Up to and including 6 hours | ₹60,000 | ₹30,000 |
-| More than 6 hours | ₹1,00,000 | ₹50,000 |
+| Full day | ₹50,000 | ₹25,000 |
+| Morning | ₹25,000 | ₹12,500 |
+| Evening | ₹25,000 | ₹12,500 |
 
 The advance amount is 50% of the total booking price.
 
-The system will calculate the duration using the requested start and end timestamps.
+The system will use the selected booking session to determine the hall price.
 
 The calculated amount will be stored as a pricing snapshot with the booking so that future pricing changes do not modify an already approved booking.
 
@@ -1081,7 +1082,7 @@ The following decisions form the foundation of the initial system:
 
 # 19. Conclusion
 
-The RadhaKrishnan Mangal Karyalay Hall Booking Website will be developed as a modular monolithic web application using Next.js, React, TypeScript, Node.js, and MongoDB Atlas.
+The Saptpadi Mangal Karyalay Hall Booking Website will be developed as a modular monolithic web application using Next.js, React, TypeScript, Node.js, and MongoDB Atlas.
 
 The system architecture separates presentation, API handling, business logic, and database access to maintain clean responsibilities.
 

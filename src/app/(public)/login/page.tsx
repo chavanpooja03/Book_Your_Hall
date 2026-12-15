@@ -1,6 +1,7 @@
 import Link from "next/link";
+import { AuthForm } from "@/components/auth/auth-form";
 
-export const metadata = { title: "Sign in | RadhaKrishnan Mangal Karyalay" };
+export const metadata = { title: "Sign in | Saptpadi Mangal Karyalay" };
 
 export default function LoginPage() {
   return (
@@ -9,14 +10,8 @@ export default function LoginPage() {
         <p className="eyebrow">Welcome back</p>
         <h1 id="login-title">Sign in to your account</h1>
         <p className="auth-intro">Manage your celebration plans and booking requests.</p>
-        <form className="auth-form">
-          <label htmlFor="login-email">Email address</label>
-          <input id="login-email" name="email" type="email" autoComplete="email" placeholder="you@example.com" required />
-          <label htmlFor="login-password">Password</label>
-          <input id="login-password" name="password" type="password" autoComplete="current-password" placeholder="Enter your password" required />
-          <button className="button button-primary auth-submit" type="submit">Sign in</button>
-        </form>
-        <p className="auth-switch">New to RadhaKrishnan? <Link href="/signup">Create an account</Link></p>
+        <AuthForm mode="login" />
+        <p className="auth-switch">New to Saptpadi? <Link href="/signup">Create an account</Link></p>
       </div>
     </section>
   );

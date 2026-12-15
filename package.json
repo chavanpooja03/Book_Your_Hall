@@ -1,5 +1,5 @@
 {
-  "name": "radhakrishnan-mangal-karyalay",
+  "name": "saptpadi-mangal-karyalay",
   "version": "0.1.0",
   "private": true,
   "scripts": {
@@ -9,10 +9,14 @@
     "lint": "eslint ."
   },
   "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "jose": "^6.2.18",
     "mongoose": "^9.11.4",
-    "next": "^16.4.3",
+    "next": "^16.4.6",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1",
     "zod": "^4.6.5"
   },
   "devDependencies": {
