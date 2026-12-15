@@ -15,5 +15,6 @@ export default async function DashboardPage() {
   }
   if (user.role === "admin") redirect("/admin/dashboard");
   const bookings = await Booking.find({ userId: user._id }).sort({ createdAt: -1 }).lean();
-  return <main className="page-shell"><h1>Your dashboard</h1><p>Welcome, {user.fullName ?? user.name ?? ""}.</p><h2>Your booking requests</h2>{bookings.length ? <ul>{bookings.map((booking) => <li key={booking._id.toString()}>{booking.bookingNumber} — {booking.status}</li>)}</ul> : <p>You have no booking requests yet.</p>}</main>;
+  const displayName = String(user.fullName ?? user.name ?? "");
+  return <main className="page-shell"><h1>Your dashboard</h1><p>Welcome, {displayName}.</p><h2>Your booking requests</h2>{bookings.length ? <ul>{bookings.map((booking) => <li key={booking._id.toString()}>{booking.bookingNumber} — {booking.status}</li>)}</ul> : <p>You have no booking requests yet.</p>}</main>;
 }
