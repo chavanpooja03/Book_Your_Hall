@@ -10,6 +10,8 @@ export const metadata: Metadata = {
   description: "Choose a date and session for your celebration at Saptpadi Mangal Karyalay.",
 };
 
+export const dynamic = "force-dynamic";
+
 export default async function AvailabilityPage() {
   await connectToDatabase();
   try {
